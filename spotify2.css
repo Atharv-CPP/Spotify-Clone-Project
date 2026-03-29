@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+/* Sidebar Box */
+.home{
+    background-color: black;
+    color: white;
+    width: 30vw;
+    height: 90vh;
+    padding: 20px;
+    position: relative;
+}
+
+/* Logo inside sidebar */
+.logo{
+    position: absolute;
+    top: 15px;
+    left: 20px;
+}
+
+.logo img{
+    width: 100px;
+}
+
+/* Home & Search */
+.home ul{
+    margin-top: 80px;
+}
+
+.home ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.home ul li img{
+    width: 25px;
+    height: 25px;
+}
+
+/* Footer inside sidebar */
+.footer{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 85%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.footer a{
+    color: grey;
+    text-decoration: none;
+}

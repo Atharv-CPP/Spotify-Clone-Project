@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+img {
+    margin: 0;
+    padding: 0;
+    width: 100px;
+    height: 40px;
+}
+
+.left {
+    width: 25vw;
+    padding: 23px;
+}
+
+.right {
+    width: 75vw;
+}
+
+.home {
+    border: 2px solid red;
+    background-color: black;
+    color: white;
+    width: 30vw;
+    height: 96vh;
+    padding: 10px;
+}
+
+.home ul li {
+
+    width: 5px;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.footer {
+    margin: 14px;
+    display: flex;
+    font-size: 13px;
+    gap: 5px;
+    position: absolute;
+    bottom: 0;
+}
+
+.footer a {
+    color: grey;
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    gap: 5px;
+
+}
+
+.rightborder {
+
+    width: 63.4vw;
+    height: 92.4vh;
+    background-color: black;
+    color: white;
+    border: 2px solid red;
+    padding: 20px;
+    position: absolute;
+    top: 2px;
+    right: 4px;
+}
+
+.spotify-playlist {
+    padding-right: 30px;
+    margin-left: 5px;
+    margin-top: 16px;
+    position: absolute;
+    top: 2px;
+    right: 4px;
+    color: white;
+    align-content: flex-start;
+
+
+}
+
+.cardcontainer.card {
+    width: 200px;
+    gap: 50px;
+
+}
+
+.card img {
+    height: 130px;
+    margin-top: 25px;
+    margin-left: 5px;
+    border: 2px solid white;
+    cursor: pointer;
+
+}
+
+.card>* {
+    padding: 4px;
+    text-align: start;
+
+}
+
+.cardcontainer {
+    display: flex;
+    gap: 50px;
+    text-align: right;
+    margin-top: 40px;
+
+}
+
+.playbar {
+    position: absolute;
+    bottom: 1px;
+    background-color: rgb(21, 203, 203);
+    width: 63.4vw;
+    padding: 18px;
+    margin-left: -19px;
+
+}
+
+.songbuttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 30px;
+    margin-left: 50%;
+    cursor: pointer;
+}
+
+.seekbar {
+    height: 4px;
+    width: 100%;
+    background: grey;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 120px;
+    left: 0;
+    cursor: pointer;
+}
+
+.circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+    top: -4px;
+    left: 0%;
+    transition: left 0.2s;
+}
